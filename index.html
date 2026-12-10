@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Korean Level 3 — Lessons 1–16</title>
+<style>
+*{box-sizing:border-box}:root{--ink:#172033;--muted:#687086;--paper:#fff;--line:#e3e7ef;--blue:#2459d3;--violet:#6d4aff;--mint:#16a085}body{font-family:Inter,"Noto Sans KR",Arial,sans-serif;margin:0;background:linear-gradient(135deg,#eef4ff 0,#fafbff 46%,#f2f9f7 100%);color:var(--ink);line-height:1.55}.container{max-width:1280px;margin:auto;padding:24px 16px 48px}.hero{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:end;padding:34px;border-radius:26px;background:linear-gradient(130deg,#111a33,#21366d 62%,#315fa2);color:#fff;box-shadow:0 24px 70px rgba(38,67,130,.2)}h1{margin:0 0 6px;font-size:clamp(2rem,5vw,3.7rem);line-height:1.04;letter-spacing:-.045em}.eyebrow{color:#9fc0ff;font-weight:800;letter-spacing:.13em;text-transform:uppercase;font-size:.78rem}.muted{color:var(--muted)}.hero .muted{color:#cbd7f8;max-width:650px;margin-bottom:0}.hero-stat{min-width:180px;padding:18px 22px;border:1px solid rgba(255,255,255,.2);border-radius:18px;background:rgba(255,255,255,.09);backdrop-filter:blur(10px)}.hero-stat strong{display:block;font-size:2rem}.lesson-nav{display:grid;grid-template-columns:repeat(8,minmax(100px,1fr));gap:9px;margin:20px 0 16px}.lesson-nav button,.controls button,select{border:1px solid #d1d5db;background:#fff;padding:10px 14px;border-radius:12px;font-size:14px;font-weight:700;cursor:pointer}.lesson-nav button.active{background:linear-gradient(135deg,var(--blue),var(--violet));color:#fff;border-color:transparent;box-shadow:0 8px 18px rgba(55,75,202,.22)}.card,.quizBox{background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 14px 40px rgba(24,42,86,.08)}.card{padding:22px}h2{margin-top:34px}.card h2{margin:0}.toolbar{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:10px 0 4px}.search{flex:1;min-width:240px;border:1px solid var(--line);border-radius:12px;padding:11px 14px;font-size:1rem;outline:none}.search:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(36,89,211,.12)}.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;table-layout:fixed;margin-top:14px}th,td{border:1px solid #d1d5db;padding:12px 10px;text-align:left;vertical-align:top;word-wrap:break-word}th{background:#f3f4f6}.no{width:70px}.ko{width:235px}.en{width:auto}.korean{font-size:16px;font-weight:700}.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:14px 0}.quizBox{padding:12px 16px}.q{padding:14px 4px;border-bottom:1px dashed #d1d5db}.q:last-child{border:0}.opts{margin-top:8px;display:grid;gap:7px}.pill{display:inline-block;margin-left:8px;padding:2px 8px;border-radius:999px;background:#eef2ff;font-size:12px;color:#3730a3}.result{margin-top:12px;padding:12px;border-radius:10px;background:#f3f4f6;display:none}.ok{background:#ecfdf5}.bad{background:#fef2f2}.small{font-size:13px}@media(max-width:760px){.container{padding:16px 10px 36px}.hero{grid-template-columns:1fr;padding:25px}.lesson-nav{display:flex;overflow-x:auto;flex-wrap:nowrap;padding-bottom:8px}.lesson-nav button{flex:0 0 auto}th,td{padding:10px 8px;font-size:13px}.no{width:55px}.ko{width:190px}.en{width:230px}}
+</style>
+<style>.steps{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.steps button{border:1px solid #d1d5db;background:#fff;border-radius:999px;padding:6px 12px;font-weight:700;cursor:pointer}.steps .done{background:#16a085;color:#fff;border-color:transparent}.steps .cur{background:linear-gradient(135deg,#2459d3,#6d4aff);color:#fff;border-color:transparent}.stbox{padding:20px}.wl{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin:12px 0}.wc{border:1px solid #e3e7ef;border-radius:14px;padding:12px}.wc b{font-size:1.25rem;display:block}.big{border:0;border-radius:12px;padding:12px 20px;font-weight:800;font-size:15px;cursor:pointer;background:linear-gradient(135deg,#2459d3,#6d4aff);color:#fff;margin:6px 6px 0 0}.ghost{background:#eef1f7;color:#172033}.sq{border-top:1px solid #e3e7ef;padding:12px 0}.sq .k{font-size:1.2rem;font-weight:800}.op{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border:1px solid #d1d5db;border-radius:10px;background:#fff;cursor:pointer;font-size:15px}.op.sel{border-color:#2459d3;background:#eef4ff}.op.ok{background:#d9f7ea;border-color:#16a085}.op.bad{background:#fde2e2;border-color:#c0392b}</style>
+</head>
+<body><main class="container">
+<header class="hero"><div><div class="eyebrow">Korean Level 3</div><h1>Lessons 1–16 Study Hub</h1><p class="muted">Review practical Korean vocabulary, understand each meaning, and test yourself with a fresh bilingual quiz.</p></div><div class="hero-stat"><span>Course collection</span><strong>16 lessons</strong><span id="total">— words</span></div></header>
+<nav class="lesson-nav" aria-label="Lessons"><button data-key="1" class="active">Lesson 1</button><button data-key="2">Lesson 2</button><button data-key="3">Lesson 3</button><button data-key="4">Lesson 4</button><button data-key="5">Lesson 5</button><button data-key="6">Lesson 6</button><button data-key="7">Lesson 7</button><button data-key="8">Lesson 8</button><button data-key="9">Lesson 9</button><button data-key="10">Lesson 10</button><button data-key="11">Lesson 11</button><button data-key="12">Lesson 12</button><button data-key="13">Lesson 13</button><button data-key="14">Lesson 14</button><button data-key="15">Lesson 15</button><button data-key="16">Lesson 16</button><button data-key="all">All lessons</button></nav>
+<section class="card"><h2 id="title">Lesson 1 — Vocabulary</h2><div class="toolbar"><p id="count" class="muted"></p><input id="search" class="search" type="search" placeholder="Search Korean or Bangla…" aria-label="Search vocabulary"></div><div class="table-wrap"><table><thead><tr><th class="no">No.</th><th class="ko">Korean</th><th>বাংলা অর্থ</th></tr></thead><tbody id="body"></tbody></table></div></section>
+<h2>Step-by-Step Study</h2><div id="steps" class="steps"></div><div id="study" class="quizBox stbox"></div>
+<div hidden><h2>Vocabulary Quiz (MCQ)</h2><div class="controls"><label>Number of questions: <select id="amount"><option value="10">10 (Random)</option><option value="20" selected>20 (Random)</option><option value="30">30 (Random)</option><option value="all">All words in selected lesson</option></select></label><button id="new">New Quiz</button><button id="submit">Submit</button></div><div id="quiz" class="quizBox"></div><div id="score" class="result"></div>
+</div>
+</main>
+<script>
+const makeLesson=raw=>raw.trim().split("\n").filter(Boolean).map(line=>{const split=line.indexOf("|");return{ko:line.slice(0,split),en:line.slice(split+1)}});
+const L1=makeLesson(`
+공감대가 없다|মতের মিল/সহমর্মিতা নেই
+사이가 멀어지다|সম্পর্ক দূরে সরে যাওয়া
+연락이 끊기다|যোগাযোগ বন্ধ হয়ে যাওয়া
+대하다|আচরণ করা / মোকাবিলা করা
+후배|জুনিয়র
+상사|ঊর্ধ্বতন / বস
+지시|নির্দেশ
+거절하다|প্রত্যাখ্যান করা
+요청|অনুরোধ
+방법|উপায় / পদ্ধতি
+솔직하다|সৎ / খোলামেলা
+예의를 지키다|ভদ্রতা বজায় রাখা
+공감|সহমর্মিতা
+사귀다|মেলামেশা করা / প্রেম করা
+부족하다|কম হওয়া / অপর্যাপ্ত
+내성적이다|অন্তর্মুখী
+속도|গতি
+관심을 갖다|আগ্রহ নেওয়া
+사이좋다|ভালো সম্পর্ক থাকা
+위로|সান্ত্বনা
+줄이다|কমানো
+안부|খোঁজখবর / কুশল
+문제를 풀다|সমস্যা সমাধান করা
+외우다|মুখস্থ করা
+적응하다|মানিয়ে নেওয়া
+노력 중이다|চেষ্টা করছে
+이야기를 나누다|কথা বলা / আলাপ করা
+동호회|শখের ক্লাব
+대통령|রাষ্ট্রপতি
+말다툼|বাকবিতণ্ডা
+답답하다|হতাশ/অস্বস্তিকর লাগা
+이직|চাকরি বদল
+옮기다|সরানো / বদলি হওয়া / স্থানান্তর করা
+대부분|অধিকাংশ
+`);
+const L2=makeLesson(`
+외향적이다|বহির্মুখী
+내성적이다|অন্তর্মুখী
+적극적이다|সক্রিয় / উদ্যোগী
+소극적이다|নিষ্ক্রিয় / লাজুক ধরনের
+꼼꼼하다|খুঁটিনাটি খেয়াল রাখে এমন
+덜렁거리다|এলোমেলো/অগোছালো স্বভাবের হওয়া
+다정하다|স্নেহশীল / মায়াবী
+무뚝뚝하다|গম্ভীর / কম কথা বলে
+(성격이) 느긋하다|শান্ত স্বভাবের / ধীরস্থির
+(성격이) 급하다|তাড়াহুড়ো স্বভাবের
+활발하다|চঞ্চল / প্রাণবন্ত
+동아리|ক্লাব
+봉사|স্বেচ্ছাসেবা
+습관|অভ্যাস
+(계획을) 세우다|পরিকল্পনা করা
+장기 자랑|প্রতিভা প্রদর্শন
+앞에 나서다|সামনে এগিয়ে আসা / নেতৃত্ব নেওয়া
+낯설다|অপরিচিত লাগা
+공무원|সরকারি কর্মকর্তা
+네일 아티스트|নেল আর্টিস্ট
+유머 감각이 많다|রসবোধ ভালো
+설레다|উত্তেজিত/আবেগে কাঁপা
+시끄럽다|শব্দময় / কোলাহলপূর্ণ
+다투다|ঝগড়া করা
+동호회|শখের ক্লাব / সমিতি
+달라지다|বদলে যাওয়া
+눈을 흘기다|চোখ রাঙানো / কটমট করে তাকানো
+`);
+const L3=makeLesson(`
+상담을 받다|পরামর্শ/কাউন্সেলিং নেওয়া
+통번역 서비스를 받다|অনুবাদ ও দোভাষী সেবা পাওয়া
+구직/창업 상담을 받다|চাকরি/ব্যবসা শুরু বিষয়ে পরামর্শ নেওয়া
+아이를 맡기다|বাচ্চাকে কারও জিম্মায় রাখা
+장난감을 대여하다|খেলনা ভাড়া নেওয়া
+육아 정보를 얻다|শিশুপালন সম্পর্কিত তথ্য পাওয়া
+노인을 돌보다|বয়স্কদের দেখাশোনা করা
+한국 문화를 배우다|কোরিয়ান সংস্কৃতি শেখা
+건강 검진을 받다|স্বাস্থ্য পরীক্ষা করা
+예방 접종을 받다|টিকা নেওয়া
+임금 체불|বেতন বকেয়া থাকা
+산업 재해|শিল্প দুর্ঘটনা
+근무 조건|কাজের শর্ত
+의료 상담|চিকিৎসা পরামর্শ
+참가 자격|অংশগ্রহণের যোগ্যতা
+정착|স্থায়ীভাবে বসবাস/মানিয়ে নেওয়া
+교류실|আদান-প্রদান কক্ষ / কমিউনিটি রুম
+장|স্থান / ক্ষেত্র / জায়গা
+활용되다|ব্যবহার হওয়া
+고충|কষ্ট / অভিযোগ / সমস্যা
+`);
+const L4=makeLesson(`
+사이즈가 작다|সাইজ ছোট
+색상이 다르다|রং আলাদা / ভিন্ন
+바지가 헐렁하다|প্যান্ট ঢিলা
+바지가 끼다|প্যান্ট টাইট / আঁটসাঁট
+얼룩이 있다|দাগ আছে
+단추가 떨어지다|বোতাম খুলে/পড়ে যাওয়া
+바느질이 잘못되다|সেলাই ভুল হওয়া
+교환하다|বদল করা / এক্সচেঞ্জ করা
+환불하다|টাকা ফেরত নেওয়া / রিফান্ড করা
+고객 센터에 문의하다|কাস্টমার সেন্টারে জিজ্ঞেস করা
+소비자 상담 센터|ভোক্তা পরামর্শ কেন্দ্র
+상담하다|পরামর্শ করা
+치수|মাপ / সাইজ
+실수|ভুল
+택배비|কুরিয়ার/ডেলিভারি খরচ
+추천하다|সুপারিশ করা
+가능하다|সম্ভব
+개봉하다|খোলা / আনবক্স করা
+훼손하다|ক্ষতি করা / নষ্ট করা
+구입하다|কেনা / ক্রয় করা
+신선식품|টাটকা খাবার
+냉동식품|হিমায়িত খাবার
+파손|ভাঙা / ক্ষতিগ্রস্ত হওয়া
+수선하다|মেরামত করা
+불가능|অসম্ভব
+증정품|উপহারস্বরূপ পণ্য
+반납하다|ফেরত জমা দেওয়া
+구매점|কেনার দোকান
+미개봉|না খোলা / সিল করা
+포장하다|প্যাক করা
+문의하다|জানতে চাওয়া / অনুসন্ধান করা
+판매자|বিক্রেতা
+특별하다|বিশেষ
+세일 상품|সেলের পণ্য
+소비자|ভোক্তা / ক্রেতা
+`);
+const L5=makeLesson(`
+지출|খরচ / ব্যয়
+축의금|শুভেচ্ছার টাকা / উপহারের টাকা
+식비|খাবার খরচ
+통신비|ফোন/ইন্টারনেট খরচ
+교육비|শিক্ষা খরচ
+의료비|চিকিৎসা খরচ
+경조사비|বিয়ে-শোক ইত্যাদির খরচ
+공과금|ইউটিলিটি বিল
+문화생활비|বিনোদন/সাংস্কৃতিক খরচ
+가계부|সংসারের হিসাবের খাতা
+결제하다|পেমেন্ট করা
+포인트|পয়েন্ট
+쿠폰|কুপন
+적립하다|জমা করা / পয়েন্ট সঞ্চয় করা
+충동구매|হঠাৎ কেনাকাটা / ইমপালস বাইং
+난방비|গরমের বিল / হিটিং খরচ
+수리하다|মেরামত করা
+중고차|ব্যবহৃত গাড়ি
+물려받다|উত্তরাধিকার/কারও কাছ থেকে পাওয়া
+보일러|বয়লার
+들다|খরচ হওয়া / লাগা
+온도|তাপমাত্রা
+통신사|মোবাইল/টেলিকম কোম্পানি
+장을 보다|বাজার করা
+공유|শেয়ার / ভাগাভাগি
+전시 상품|ডিসপ্লে পণ্য
+이월 상품|আগের মৌসুমের পণ্য
+합리적이다|যুক্তিসংগত / সাশ্রয়ী
+비용이 들다|খরচ হওয়া
+비용이 부담되다|খরচ বোঝা হয়ে দাঁড়ানো
+비용이 부담스럽다|খরচ কষ্টকর/বেশি মনে হওয়া
+비용을 줄이다|খরচ কমানো
+공동 구매|যৌথ ক্রয়
+벼룩시장|ফ্লি মার্কেট
+정반대|একেবারে উল্টো
+흠집|দাগ / ক্ষত / স্ক্র্যাচ
+육아용품|শিশুপালনের সামগ্রী
+설문 조사|জরিপ
+실시하다|পরিচালনা করা
+차지하다|দখল করা / স্থান নেওয়া
+한편|অন্যদিকে
+`);
+const L6=makeLesson(`
+빌딩 숲|উঁচু দালানের জঙ্গল
+산업 단지|শিল্প এলাকা / ইন্ডাস্ট্রিয়াল কমপ্লেক্স
+안전하다|নিরাপদ
+소음이 심하다|শব্দ খুব বেশি
+공기가 탁하다|বাতাস ঘোলা / দূষিত
+산책로가 있다|হাঁটার পথ আছে
+거리가 깨끗하다|রাস্তা পরিষ্কার
+문화 시설이 많다|সাংস্কৃতিক সুবিধা অনেক
+걸어서 공원에 갈 수 있다|হেঁটে পার্কে যাওয়া যায়
+논|ধানের ক্ষেত
+밭|সবজিক্ষেত / চাষের জমি
+과수원|ফলের বাগান
+비닐하우스|গ্রিনহাউস / প্লাস্টিক ঘর
+한적하다|নিরিবিলি
+공기가 맑다|বাতাস পরিষ্কার
+직접 농사를 짓다|নিজে চাষাবাদ করা
+하천이 흐르다|খাল/ছোট নদী বয়ে যাওয়া
+경치가 좋다|দৃশ্য সুন্দর
+자연환경이 좋다|প্রাকৃতিক পরিবেশ ভালো
+비명 소리|চিৎকারের শব্দ
+지역|এলাকা / অঞ্চল
+범인|অপরাধী
+놀이터|খেলার মাঠ
+여쭤보다|বিনয়ের সাথে জিজ্ঞেস করা
+체육 센터|ক্রীড়া কেন্দ্র
+정문|প্রধান ফটক
+풍경화|প্রাকৃতিক দৃশ্যের ছবি
+풍경|দৃশ্য / প্রাকৃতিক দৃশ্য
+자연 경관|প্রাকৃতিক সৌন্দর্য
+최고급|সর্বোচ্চ মানের / প্রিমিয়াম
+실크 로드|সিল্ক রোড
+현장|ঘটনাস্থল / সাইট
+옛날|আগেকার সময় / পুরোনো দিন
+건축물|স্থাপনা / ভবন
+간직하다|যত্নে রাখা / মনে লালন করা
+평지|সমতল ভূমি
+펼쳐지다|বিস্তৃত হওয়া / ছড়িয়ে পড়া
+언덕|টিলা / পাহাড়ি ঢাল
+일정|সময়সূচি
+포함되다|অন্তর্ভুক্ত হওয়া
+건조하다|শুষ্ক হওয়া
+염소|ছাগল
+풀|ঘাস
+`);
+const L7=makeLesson(`
+공연|পরিবেশনা / শো
+뮤지컬|মিউজিক্যাল
+연극|নাটক
+연주회|সঙ্গীতানুষ্ঠান / বাদ্যযন্ত্র পরিবেশনা
+난타|নানতা (কোরিয়ান পারকাশন শো)
+사물놀이|সামুলনোরি (কোরিয়ান ঐতিহ্যবাহী বাদ্য)
+길거리 공연(버스킹)|রাস্তার পরিবেশনা / বাস্কিং
+전시회|প্রদর্শনী
+미술|চিত্রকলা / শিল্প
+사진|ছবি / আলোকচিত্র
+공예|হস্তশিল্প
+콘서트|কনসার্ট
+케이팝(K-pop)|কে-পপ
+재즈(Jazz) 콘서트|জ্যাজ কনসার্ট
+토크 콘서트(강연)|টক কনসার্ট / বক্তৃতা অনুষ্ঠান
+정보를 검색하다|তথ্য খোঁজা / সার্চ করা
+예매하다|আগাম টিকিট বুক করা
+수령하다|গ্রহণ করা
+좌석|আসন / সিট
+찾다|খুঁজে পাওয়া / খোঁজা
+관람하다|দেখা / উপভোগ করা
+감상 소감|দেখার অনুভূতি / রিভিউ
+기대하다|আশা করা / অপেক্ষায় থাকা
+감동적이다|আবেগময় / হৃদয়ছোঁয়া
+인상적이다|চিত্তাকর্ষক / মনে দাগ কাটে এমন
+안내 방송|ঘোষণা / নির্দেশনা সম্প্রচার
+전원을 끄다|বিদ্যুৎ/পাওয়ার বন্ধ করা
+입장하다|প্রবেশ করা
+택배|কুরিয়ার / পার্সেল
+참석하다|উপস্থিত থাকা / অংশ নেওয়া
+유창하다|সাবলীল হওয়া
+작가|লেখক / শিল্পী
+장면|দৃশ্য
+표정|মুখের ভাব
+헤어지다|বিদায় নেওয়া / আলাদা হওয়া
+추천하다|সুপারিশ করা
+입장권|প্রবেশপত্র / টিকিট
+초대권|আমন্ত্রণপত্র / ফ্রি পাস
+예약 번호|বুকিং নম্বর
+할인|ছাড় / ডিসকাউন্ট
+연령|বয়স
+유의 사항|সতর্কতা / খেয়াল রাখার বিষয়
+무료|বিনামূল্যে
+부담이 없다|চাপ নেই / বোঝা লাগে না
+할인을 받다|ছাড় পাওয়া
+행사|অনুষ্ঠান / ইভেন্ট
+박물관|জাদুঘর
+경험이 쌓이다|অভিজ্ঞতা জমা হওয়া / বাড়া
+`);
+const L8=makeLesson(`
+고추장|কোরিয়ান লাল মরিচের পেস্ট
+간장|সয়া সস
+된장|সয়াবিন পেস্ট / ডেনজাং
+참기름|তিলের তেল
+식초|ভিনেগার
+고춧가루|মরিচের গুঁড়া
+깨|তিল
+후추|গোলমরিচ
+당근을 씻다|গাজর ধোয়া
+양파 껍질을 벗기다|পেঁয়াজের খোসা ছাড়ানো
+감자를 칼로 썰다|আলু ছুরি দিয়ে কাটা
+마늘을 다지다|রসুন কুচি করা
+물을 끓이다|পানি ফুটানো
+기름에 튀기다|তেলে ভাজা
+만두를 찌다|মান্দু/ডাম্পলিং ভাপে সেদ্ধ করা
+계란을 삶다|ডিম সেদ্ধ করা
+밥을 볶다|ভাত ভাজা
+나물을 무치다|সবজি/নামুল মাখানো
+고기를 굽다|মাংস ভাজা/গ্রিল করা
+시금치를 데치다|পালং শাক ব্ল্যাঞ্চ করা / হালকা সেদ্ধ করা
+토기|মাটির পাত্র
+유모차|বেবি স্ট্রলার / শিশুর গাড়ি
+냉동실|ফ্রিজার
+죽|জাউ / পোরিজ
+익다|সেদ্ধ/রাঁধা হওয়া, পাকা হওয়া
+믹서기|ব্লেন্ডার
+환자|রোগী
+이유식|শিশুখাদ্য
+뷔페|বুফে
+군침이 돌다|জিভে পানি আসা
+뿌리다|ছিটানো
+채를 썰다|লম্বা সরু করে কাটা
+얇게 썰다|পাতলা করে কাটা
+깍둑썰다|কিউব করে কাটা
+절이다|লবণ/মসলা দিয়ে ভিজিয়ে রাখা
+담다|রাখা / ভরা
+간을 맞추다|স্বাদ ঠিক করা / লবণ-মসলা ঠিক করা
+양을 맞추다|পরিমাণ মিলিয়ে নেওয়া
+시간을 맞추다|সময় ঠিকমতো মিলানো
+부침 가루|ভাজা/প্যানকেকের মিশ্র আটা
+부치다|প্যানে ভাজা
+식용유를 두르다|ভাজার জন্য তেল দেওয়া / তেল মাখানো
+`);
+const L9=makeLesson(`
+고장이 나다|নষ্ট হয়ে যাওয়া
+하수구가 막히다|ড্রেন বন্ধ হয়ে যাওয়া
+변기가 막히다|টয়লেট বন্ধ হয়ে যাওয়া
+물이 안 나오다|পানি না আসা
+물이 새다|পানি লিক করা
+전등이 나가다|বাতি নষ্ট/নিভে যাওয়া
+문이 잠기다|দরজা লক হয়ে যাওয়া
+가스불이 안 들어오다|গ্যাসের আগুন না জ্বলা
+냉동이 안 되다|ফ্রিজিং না হওয়া
+와이파이 연결이 안 되다|ওয়াই-ফাই সংযোগ না হওয়া
+액정이 깨지다|স্ক্রিন ভেঙে যাওয়া
+부팅이 안 되다|বুট না হওয়া
+전원이 안 켜지다|পাওয়ার অন না হওয়া
+서비스 센터에 문의하다|সার্ভিস সেন্টারে যোগাযোগ করা
+출장 서비스를 신청하다|অন-সাইট সার্ভিসের আবেদন করা
+서비스 센터에 방문하다|সার্ভিস সেন্টারে যাওয়া
+고치다|মেরামত করা
+수리하다|মেরামত করা
+수리 비용을 내다|মেরামতের খরচ দেওয়া
+무상 수리를 받다|বিনামূল্যে মেরামত সেবা পাওয়া
+딱딱하다|কঠিন / শক্ত
+바닥|মেঝে / তলা
+떨어뜨리다|ফেলে দেওয়া / হাত থেকে পড়ে যাওয়া
+속도|গতি
+예방 주사|প্রতিরোধমূলক টিকা
+냉기|ঠান্ডা বাতাস / শীতলতা
+조절하다|নিয়ন্ত্রণ করা / সমন্বয় করা
+점검하다|পরীক্ষা করা / চেক করা
+보험에 가입하다|বিমায় যোগ দেওয়া
+고객 부담금|গ্রাহকের বহনযোগ্য খরচ
+제외하다|বাদ দেওয়া
+환급받다|ফেরত পাওয়া / রিইমবার্সমেন্ট পাওয়া
+갈등|দ্বন্দ্ব
+일시적|অস্থায়ী
+플러그|প্লাগ
+뽑다|টেনে বের করা / আনপ্লাগ করা
+꽂다|লাগানো / প্লাগ ইন করা
+밸브|ভালভ
+잠그다|বন্ধ করা / আটকে দেওয়া
+펌프질|পাম্প করা
+종료하다|বন্ধ করা / শেষ করা
+뚫다|ছিদ্র করা / বন্ধ অংশ খুলে দেওয়া
+이물질|বিদেশি বস্তু / ময়লা কণা
+`);
+const L10=makeLesson(`
+학원 강사|কোচিং/হাগওন শিক্ষক
+다문화 언어 강사|বহুসাংস্কৃতিক ভাষা শিক্ষক
+편의점 아르바이트|কনভিনিয়েন্স স্টোরে পার্ট-টাইম কাজ
+시간제|ঘণ্টাভিত্তিক / পার্ট-টাইম পদ্ধতি
+사업하다|ব্যবসা করা
+가게를 차리다|দোকান খোলা
+통역|দোভাষী কাজ / ইন্টারপ্রিটেশন
+번역|অনুবাদ
+전문성|দক্ষতা / পেশাগত বিশেষজ্ঞতা
+안정적이다|স্থিতিশীল
+근무 환경|কর্মপরিবেশ
+월급|মাসিক বেতন
+출퇴근이 자유롭다|আসা-যাওয়া/কমিউটিংয়ে স্বাধীনতা আছে
+발전 가능성|উন্নতির সম্ভাবনা
+사회에 기여하다|সমাজে অবদান রাখা
+자기 계발|আত্মউন্নয়ন
+보람을 느끼다|সার্থকতা অনুভব করা
+구인 광고|চাকরির বিজ্ঞাপন
+이력서|সিভি / জীবনবৃত্তান্ত
+지원서|আবেদনপত্র
+서류를 제출하다|কাগজপত্র জমা দেওয়া
+필기시험을 보다|লিখিত পরীক্ষা দেওয়া
+면접을 보다|সাক্ষাৎকার দেওয়া
+분야|ক্ষেত্র / বিভাগ
+인원|লোকসংখ্যা / জনবল
+제출|জমা / সাবমিশন
+문의|জিজ্ঞাসা / অনুসন্ধান
+지원|আবেদন / সহায়তা
+증명서|সনদপত্র
+사본|অনুলিপি / কপি
+자격증|সার্টিফিকেট / লাইসেন্স
+`);
+const L11=makeLesson(`
+주택|বাসস্থান / বাড়ি
+아파트|অ্যাপার্টমেন্ট
+오피스텔|অফিসটেল / স্টুডিও অ্যাপার্টমেন্ট
+빌라|ভিলা / ছোট বহুতল বাসা
+원룸|ওয়ানরুম / এক-কক্ষের বাসা
+기숙사|হোস্টেল / ডরমিটরি
+매매|ক্রয়-বিক্রয়
+임대|ভাড়া / লিজ
+전세|জিওন্সে (এককালীন জামানতভিত্তিক ভাড়া ব্যবস্থা)
+월세|মাসিক ভাড়া
+편의 시설|সুবিধা-সামগ্রী / অ্যামেনিটি
+산책로|হাঁটার পথ
+전망|দৃশ্য / ভিউ
+햇빛|রোদ / সূর্যালোক
+내부|ভিতরের অংশ / ইন্টেরিয়র
+환경|পরিবেশ
+형태|ধরন / আকৃতি
+선호하다|পছন্দ করা
+테라스|টেরেস
+층간 소음|তলা-ভিত্তিক শব্দদূষণ / উপরের-নিচের ফ্ল্যাটের শব্দ
+도보|পায়ে হেঁটে / হাঁটা দূরত্ব
+등기부 등본|রিয়েল এস্টেট রেজিস্ট্রেশনের সত্যায়িত কপি
+부동산 중개소|রিয়েল এস্টেট এজেন্সি
+신축|নতুন নির্মিত
+역세권|স্টেশনের কাছাকাছি এলাকা
+잔금|বাকি চূড়ান্ত টাকা / ফাইনাল পেমেন্ট
+전입 신고|ঠিকানা পরিবর্তন/মুভ-ইন নিবন্ধন
+특약 사항|বিশেষ শর্তাবলি
+풀 옵션|ফুল-অপশন / সব প্রয়োজনীয় সরঞ্জামসহ
+`);
+const L12=makeLesson(`
+설날|সোল্লাল / কোরিয়ান চান্দ্র নববর্ষ
+정월 대보름|চান্দ্র বছরের প্রথম পূর্ণিমা
+추석|চুসক / কোরিয়ান ফসল উৎসব
+동지|শীতকালীন অয়ন / উইন্টার সলস্টিস
+음력|চান্দ্র পঞ্জিকা
+부럼|প্রথম পূর্ণিমায় খাওয়া শক্ত বাদামজাত খাবার
+팥죽|লাল শিমের পায়েস/জাউ
+송편|সোংপিয়ন (কোরিয়ান চালের পিঠা)
+떡국|চালের কেকের স্যুপ
+기원하다|কামনা করা / প্রার্থনা করা
+피부병|চর্মরোগ
+생기다|হওয়া / সৃষ্টি হওয়া
+붉은색|লাল রং
+쫓다|তাড়া করা / তাড়িয়ে দেওয়া
+가족과 친척들이 모여 윷놀이를 하다|পরিবার ও আত্মীয়রা একত্র হয়ে ইয়ুৎনোরি খেলে
+연날리기, 제기차기 놀이를 즐기다|ঘুড়ি ওড়ানো ও জেগিচাগি খেলা উপভোগ করা
+보름달을 보며 소원을 빌다|পূর্ণিমার চাঁদ দেখে মনোবাসনা করা
+햇곡식과 햇과일로 차례를 지내다|নতুন ফসল ও ফল দিয়ে পূর্বপুরুষের আনুষ্ঠানিকতা পালন করা
+풍습|রীতি / প্রথা
+한가위|হানগাউই (চুসকের আরেক নাম)
+황금연휴|দীর্ঘ ছুটি / গোল্ডেন হলিডে
+귀성 전쟁|নিজ শহরে ফেরার ভীষণ যানজট/ভিড়
+귀성객|নিজ শহরে ফেরা যাত্রী
+고속 도로|এক্সপ্রেসওয়ে / মহাসড়ক
+붐비다|ভিড় হওয়া
+근하신년|শুভ নববর্ষ
+가득하다|ভরে থাকা
+빌다|প্রার্থনা করা / কামনা করা
+친지들|আত্মীয়স্বজন
+보름달|পূর্ণিমার চাঁদ
+넉넉하다|প্রচুর / স্বচ্ছন্দ
+풍성하다|সমৃদ্ধ / প্রাচুর্যময়
+덕담을 하다|শুভকামনামূলক কথা বলা
+세배하다|নববর্ষের প্রণাম করা
+설빔을 입다|নতুন বছরের পোশাক পরা
+세뱃돈을 받다|নববর্ষের উপহার টাকা পাওয়া
+`);
+const L13=makeLesson(`
+업무|কাজ / দায়িত্ব
+지시|নির্দেশ
+작성하다|লিখে তৈরি করা / খসড়া করা
+결재|অনুমোদন / সাইন-অফ
+정비하다|গুছিয়ে নেওয়া / মেরামত করা
+작동|চালনা / কাজ করা
+공구|যন্ত্রপাতি / টুলস
+재고|মজুত / ইনভেন্টরি
+자재|উপকরণ / ম্যাটেরিয়াল
+제출하다|জমা দেওয়া
+작업|কাজ / কার্যপ্রক্রিয়া
+마무리하다|শেষ করা / গুছিয়ে শেষ করা
+스스로|নিজে নিজে
+거주하다|বসবাস করা
+창고|গুদামঘর
+적응하다|মানিয়ে নেওয়া
+방식|পদ্ধতি
+파악하다|বুঝে নেওয়া / অনুধাবন করা
+허락을 받다|অনুমতি পাওয়া
+상의하다|পরামর্শ করা / আলোচনা করা
+반반씩|অর্ধেক অর্ধেক / ভাগাভাগি করে
+모집 공고|নিয়োগ বিজ্ঞপ্তি
+직종|পেশার ধরন / চাকরির ধরন
+사무직|অফিসের চাকরি
+생산직|উৎপাদনমুখী চাকরি
+관리직|ব্যবস্থাপনা পদ
+영업직|বিক্রয়/সেলস পদ
+판매직|পণ্য বিক্রির কাজ
+일용직|দৈনিক মজুরির কাজ
+급여|বেতন / পারিশ্রমিক
+연봉|বার্ষিক বেতন
+주급|সাপ্তাহিক বেতন
+일당|দৈনিক মজুরি
+시급|ঘণ্টাপ্রতি মজুরি
+수당(보너스)|ভাতা / বোনাস
+해소하다|দূর করা / লাঘব করা
+성과|ফলাফল / সাফল্য
+피로|ক্লান্তি
+정확하다|সঠিক / নির্ভুল
+상사|ঊর্ধ্বতন কর্মকর্তা / বস
+상하 관계|উর্ধ্ব-নিম্ন সম্পর্ক
+재충전하다|নতুন উদ্যম সঞ্চয় করা / রিচার্জ হওয়া
+책임감|দায়িত্ববোধ
+원만하다|সুমধুর / ভালোভাবে চলা
+`);
+const L14=makeLesson(`
+정보를 검색하다|তথ্য খোঁজা / সার্চ করা
+인터넷 뱅킹을 하다|ইন্টারনেট ব্যাংকিং করা
+인터넷 쇼핑을 하다|অনলাইন শপিং করা
+이메일을 보내다|ইমেইল পাঠানো
+인터넷 강의를 듣다|অনলাইন ক্লাস/লেকচার শোনা
+영화를 감상하다|সিনেমা দেখা / উপভোগ করা
+에스엔에스(SNS)를 하다|সোশ্যাল মিডিয়া ব্যবহার করা
+댓글을 남기다|মন্তব্য রেখে যাওয়া
+유튜브(Youtube)를 보다|ইউটিউব দেখা
+사진/동영상을 촬영하다|ছবি/ভিডিও তোলা
+영상 통화를 하다|ভিডিও কল করা
+문자를 보내다|মেসেজ পাঠানো
+어휘 뜻을 찾다|শব্দের অর্থ খুঁজে দেখা
+게임을 하다|গেম খেলা
+앱(App)을 설치하다|অ্যাপ ইনস্টল করা
+최신|সর্বশেষ / নতুনতম
+간편하다|সহজ / সুবিধাজনক
+세계적|বিশ্বব্যাপী / আন্তর্জাতিক
+출장을 가다|অফিসিয়াল সফরে যাওয়া
+홈페이지|ওয়েবসাইট / হোমপেজ
+회원 가입을 하다/회원으로 가입하다|সদস্য হিসেবে নিবন্ধন করা
+본인 확인|পরিচয় যাচাই
+개통하다|সার্ভিস চালু/অ্যাকটিভ করা
+접속하다|সংযোগ করা / লগইন করা
+영상|ভিডিও
+추천하다|সুপারিশ করা
+긍정적|ইতিবাচক
+고립감|বিচ্ছিন্নতার অনুভূতি
+대중화|জনপ্রিয় হয়ে ওঠা / ব্যাপক প্রচলন
+부정적|নেতিবাচক
+인터넷 중독|ইন্টারনেট আসক্তি
+불면증|অনিদ্রা
+시력 약화|দৃষ্টিশক্তি দুর্বল হওয়া
+음주 운전|মদ্যপ অবস্থায় গাড়ি চালানো
+어색하다|অস্বস্তিকর / অপ্রাকৃতিক লাগা
+소통하다|যোগাযোগ করা
+신속하다|দ্রুত / ক্ষিপ্র
+해결하다|সমাধান করা
+의존도|নির্ভরতার মাত্রা
+수시로|ঘন ঘন / বারবার
+데이터|ডেটা
+보편화|সাধারণভাবে ছড়িয়ে পড়া
+소통이 단절되다|যোগাযোগ বিচ্ছিন্ন হয়ে যাওয়া
+개인 정보 유출|ব্যক্তিগত তথ্য ফাঁস
+사생활 노출|ব্যক্তিগত জীবন প্রকাশ হয়ে যাওয়া
+과유불급|অতিরিক্ত ভালো নয় / বাড়াবাড়ি ক্ষতিকর
+지혜|প্রজ্ঞা
+활용하다|ব্যবহার করা / কাজে লাগানো
+`);
+const L15=makeLesson(`
+인간관계|মানবিক সম্পর্ক
+성격이 안 맞다|স্বভাব না মেলা
+국적 취득|নাগরিকত্ব অর্জন
+제자리걸음|অগ্রগতি না হওয়া / একই জায়গায় আটকে থাকা
+병행하다|একসাথে সমান্তরালে করা
+두렵다|ভয় পাওয়া
+고부간|শাশুড়ি-বউমার সম্পর্ক
+불투명하다|অনিশ্চিত / অস্পষ্ট
+뒤풀이하다|অনুষ্ঠান শেষে আড্ডা/আফটার-পার্টি করা
+만성 피로|দীর্ঘস্থায়ী ক্লান্তি
+불면증|অনিদ্রা
+일정하다|নিয়মিত / স্থির
+재테크|আর্থিক পরিকল্পনা / বিনিয়োগ ব্যবস্থাপনা
+머리가 복잡하다|মাথা জটিল/বিক্ষিপ্ত লাগা
+신경이 쓰이다|দুশ্চিন্তা হওয়া / মনে লাগা
+속이 타다|অন্তরে পোড়া/ভীষণ উদ্বিগ্ন হওয়া
+골치가 아프다|মাথাব্যথা হওয়া / ঝামেলাপূর্ণ হওয়া
+눈앞이 캄캄하다|সব অন্ধকার মনে হওয়া / হতাশ লাগা
+발을 못 뻗고 자다|চিন্তায় আরামে ঘুমাতে না পারা
+고민을 털어놓다|মনের দুশ্চিন্তা খুলে বলা
+고민을 나누다|দুশ্চিন্তা ভাগাভাগি করা
+조언을 구하다|পরামর্শ চাওয়া
+상담을 받다|কাউন্সেলিং / পরামর্শ নেওয়া
+고민을 덜다|দুশ্চিন্তা কিছুটা কমানো
+고민을 해결하다|দুশ্চিন্তার সমাধান করা
+고민을 털어버리다|দুশ্চিন্তা ঝেড়ে ফেলা
+급여|বেতন
+일당|দৈনিক মজুরি
+우울증|বিষণ্নতা
+고혈압|উচ্চ রক্তচাপ
+당뇨|ডায়াবেটিস
+일시적|অস্থায়ী
+의심하다|সন্দেহ করা
+보고되다|রিপোর্ট হওয়া / জানানো হওয়া
+`);
+const L16=makeLesson(`
+체감 온도|অনুভূত তাপমাত্রা
+습도|আর্দ্রতা
+비 올 확률|বৃষ্টি হওয়ার সম্ভাবনা
+미세 먼지|সূক্ষ্ম ধূলিকণা / ফাইন ডাস্ট
+최저 기온|সর্বনিম্ন তাপমাত্রা
+최고 기온|সর্বোচ্চ তাপমাত্রা
+일교차가 크다|দিন-রাতের তাপমাত্রার পার্থক্য বেশি
+비가 그치다|বৃষ্টি থেমে যাওয়া
+날이 개다|আকাশ পরিষ্কার হওয়া
+기온이 영하로 떨어지다|তাপমাত্রা শূন্যের নিচে নেমে যাওয়া
+폭염 주의보|তাপদাহ সতর্কতা
+호우/한파 경보|ভারী বৃষ্টি/শৈত্যপ্রবাহ সতর্কতা
+마스크를 쓰다|মাস্ক পরা
+대피하다|আশ্রয় নেওয়া / সরে যাওয়া
+시간을 내다|সময় বের করা
+소나기가 내리다|ঝুম/হঠাৎ বৃষ্টি নামা
+야외 행사|বাইরের অনুষ্ঠান
+체육 대회|ক্রীড়া প্রতিযোগিতা
+연기하다|পিছিয়ে দেওয়া / স্থগিত করা
+무리|অতিরিক্ত চাপ / বাড়াবাড়ি পরিশ্রম
+야유회|পিকনিক / ভ্রমণ অনুষ্ঠান
+열대야|গরমের রাত / ট্রপিক্যাল নাইট
+찬바람이 불다|ঠান্ডা বাতাস বইছে
+옷차림|পোশাক-পরিচ্ছদ
+춘곤증|বসন্তকালের ঝিমুনি/অবসাদ
+우울하다|মন খারাপ / বিষণ্ন হওয়া
+봄/가을을 타다|বসন্ত/শরৎকালে আবেগে প্রভাবিত হওয়া
+고열|তীব্র জ্বর
+근육통|মাংসপেশির ব্যথা
+독감|ফ্লু
+의심되다|সন্দেহ হওয়া
+몸이 나른하다|শরীর ঝিমঝিম/অলস লাগা
+피로를 느끼다|ক্লান্তি অনুভব করা
+기운이 없다|শক্তি না থাকা
+졸음이 오다|ঘুম পেতে থাকা
+집중력이 떨어지다|মনোযোগ কমে যাওয়া
+적응하다|মানিয়ে নেওয়া
+익숙하다|অভ্যস্ত / পরিচিত
+스트레칭을 하다|স্ট্রেচিং করা
+수면 시간|ঘুমের সময়
+건조하다|শুষ্ক হওয়া
+`);
+
+const LESSONS=[L1,L2,L3,L4,L5,L6,L7,L8,L9,L10,L11,L12,L13,L14,L15,L16];let active=L1,activeName="Lesson 1",current=[];
+const $=id=>document.getElementById(id),esc=s=>String(s).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;");
+function renderTable(){const term=$("search").value.trim().toLowerCase(),visible=term?active.filter(w=>[w.ko,w.en].some(v=>v.toLowerCase().includes(term))):active;$("title").textContent=`${activeName} — Vocabulary`;$("count").textContent=term?`${visible.length} of ${active.length} words`:`${active.length} words`;$("body").innerHTML=visible.map((w,i)=>`<tr><td>${i+1}</td><td class="korean">${esc(w.ko)}</td><td>${esc(w.en)}</td></tr>`).join("")}
+function shuffle(a){a=[...a];for(let i=a.length-1;i;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}function options(word,key){return shuffle([word,...shuffle(active.filter(x=>x[key]!==word[key])).slice(0,3)]).map(x=>x[key])}
+function buildQuiz(){$("score").style.display="none";const mode=$("amount").value,n=mode==="all"?active.length:Math.min(+mode,active.length);current=shuffle(active).slice(0,n).map((w,id)=>{const dir=Math.random()<.5?"EN_TO_KO":"KO_TO_EN",key=dir==="EN_TO_KO"?"ko":"en";return{id,dir,q:dir==="EN_TO_KO"?w.en:w.ko,correct:w[key],options:options(w,key)}});$("quiz").innerHTML=current.map((q,i)=>`<div class="q"><div><b>${i+1}.</b> ${esc(q.q)} <span class="pill">${q.dir==="EN_TO_KO"?"Bangla → Korean":"Korean → Bangla"}</span></div><div class="opts">${q.options.map(o=>`<label><input type="radio" name="q_${q.id}" value="${esc(o)}"> ${esc(o)}</label>`).join("")}</div><div id="fb_${q.id}" class="small" style="margin-top:7px"></div></div>`).join("")}
+function submitQuiz(){let right=0;current.forEach(q=>{const chosen=document.querySelector(`input[name="q_${q.id}"]:checked`),fb=$(`fb_${q.id}`);fb.style.padding="6px";fb.style.borderRadius="8px";if(chosen&&chosen.value===q.correct){right++;fb.className="small ok";fb.textContent="Correct"}else{fb.className="small bad";fb.textContent=`${chosen?"Wrong":"No answer"}. Correct: ${q.correct}`}});$("score").style.display="block";$("score").innerHTML=`<b>Score:</b> ${right} / ${current.length}`;$("score").scrollIntoView({behavior:"smooth",block:"center"})}
+document.querySelectorAll("[data-key]").forEach(btn=>btn.addEventListener("click",()=>{const key=btn.dataset.key;active=key==="all"?LESSONS.flat():LESSONS[+key-1];activeName=key==="all"?"All Lessons 1–16":`Lesson ${key}`;document.querySelectorAll("[data-key]").forEach(b=>b.classList.remove("active"));btn.classList.add("active");$("search").value="";renderTable();buildQuiz();window.scrollTo({top:0,behavior:"smooth"})}));$("search").addEventListener("input",renderTable);$("new").addEventListener("click",buildQuiz);$("submit").addEventListener("click",submitQuiz);$("total").textContent=`${LESSONS.flat().length} words`;renderTable();buildQuiz();
+</script>
+<script>
+(()=>{const S=10,PASS=0.8,$$=id=>document.getElementById(id);
+let words=[],key="1",st,qs=[];
+const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const esc=t=>t.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const n=()=>Math.ceil(words.length/S);
+const save=()=>localStorage.setItem("kiip-step-"+key,JSON.stringify(st));
+function load(k){key=k;words=k==="all"?LESSONS.flat():LESSONS[+k-1];st=null;try{st=JSON.parse(localStorage.getItem("kiip-step-"+k))}catch(e){}if(!st||st.i>n())st={i:0,phase:"learn",done:0};draw()}
+function steps(){let h="";for(let i=0;i<n();i++){h+=`<button data-i="${i}" class="${i===st.i?"cur":i<st.done?"done":""}">Step ${i+1}</button>`}$$("steps").innerHTML=h;$$("steps").querySelectorAll("button").forEach(b=>b.onclick=()=>{const i=+b.dataset.i;if(i>st.done){alert("Finish the earlier steps first.");return}st.i=i;st.phase="learn";save();draw()})}
+function draw(){steps();const box=$$("study");
+if(st.i>=n()){box.innerHTML=`<h3>🎉 Lesson complete!</h3><p class="muted">You learned all ${words.length} words.</p><button class="big" id="again">Start over</button>`;$$("again").onclick=()=>{st={i:0,phase:"learn",done:0};save();draw()};return}
+const from=st.i*S,to=Math.min(words.length,from+S),grp=words.slice(from,to);
+if(st.phase==="learn"){box.innerHTML=`<h3>Step ${st.i+1} of ${n()}: memorize words ${from+1}–${to}</h3><div class="wl">${grp.map(w=>`<div class="wc"><b>${esc(w.ko)}</b>${esc(w.en)}</div>`).join("")}</div><button class="big" id="go">I memorized them → Test</button>`;$$("go").onclick=()=>{st.phase="test";save();draw()};return}
+const pool=words.slice(0,to);qs=shuf(pool).map(w=>{const wrong=shuf([...new Set(words.filter(x=>x.en!==w.en).map(x=>x.en))]).slice(0,3);return{w,opts:shuf([w.en,...wrong]),pick:null}});
+box.innerHTML=`<h3>Test: all ${pool.length} words so far (pass ${PASS*100}%)</h3>`+qs.map((q,i)=>`<div class="sq"><div class="k">${i+1}. ${esc(q.w.ko)}</div>${q.opts.map((o,j)=>`<button class="op" data-q="${i}" data-o="${j}">${esc(o)}</button>`).join("")}</div>`).join("")+`<div id="ctl"><button class="big" id="sub">Submit</button><button class="big ghost" id="back">Back to words</button></div><div id="res"></div>`;
+box.querySelectorAll(".op").forEach(b=>b.onclick=()=>{const q=qs[b.dataset.q];if(q.locked)return;q.pick=+b.dataset.o;box.querySelectorAll(`[data-q="${b.dataset.q}"]`).forEach(x=>x.classList.toggle("sel",x===b))});
+$$("back").onclick=()=>{st.phase="learn";save();draw()};
+$$("sub").onclick=()=>{let r=0;qs.forEach((q,i)=>{q.locked=true;const bs=box.querySelectorAll(`[data-q="${i}"]`);bs.forEach((b,j)=>{if(q.opts[j]===q.w.en)b.classList.add("ok");else if(j===q.pick)b.classList.add("bad")});if(q.pick!=null&&q.opts[q.pick]===q.w.en)r++});
+const ok=r/qs.length>=PASS;$$("ctl").innerHTML="";$$("res").innerHTML=`<h3>${ok?"✅":"❌"} Score: ${r} / ${qs.length}</h3>`+(ok?`<button class="big" id="nx">${to>=words.length?"Finish lesson":"Next 10 words →"}</button>`:`<p>Need ${Math.ceil(qs.length*PASS)} to pass. Review and try again.</p><button class="big" id="rt">Retry test</button>`);
+if(ok)$$("nx").onclick=()=>{st.i++;st.done=Math.max(st.done,st.i);st.phase="learn";save();draw();$$("steps").scrollIntoView({behavior:"smooth"})};else $$("rt").onclick=()=>{draw();$$("study").scrollIntoView({behavior:"smooth"})};
+$$("res").scrollIntoView({behavior:"smooth",block:"center"})}}
+document.querySelectorAll("[data-key]").forEach(b=>b.addEventListener("click",()=>load(b.dataset.key)));load("1")})();
+</script></body></html>
